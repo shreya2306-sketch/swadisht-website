@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swadisht | Maharashtrian snacks in Prabhadevi</title>
+  <meta name="description" content="Maharashtrian snacks, lunch and drinks near Siddhivinayak Temple, Prabhadevi, Mumbai.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="shop-name" href="index.html">Swadisht <span lang="mr">चव महाराष्ट्राची</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Show pages">☰</button>
+    <ul id="nav">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Vada pav, misal and thalipeeth near Siddhivinayak Temple</h1>
+        <p>Swadisht serves vegetarian Maharashtrian snacks, lunch plates and cool drinks on Veer Savarkar Marg, Prabhadevi.</p>
+        <p class="status" id="open-status">Open every day, 7 am to 9 pm</p>
+        <a class="button" href="menu.html">See the menu</a>
+        <a class="button button-light" href="https://www.google.com/maps/search/?api=1&amp;query=Swadisht%20Prabhadevi%20Mumbai" target="_blank" rel="noopener">Get directions</a>
+      </div>
+
+      <!-- Menu board: script.js fills this in and picks the tab that suits the time of day -->
+      <div class="board">
+        <h2>What to eat</h2>
+        <div class="tabs" id="time-tabs">
+          <button data-time="morning" aria-pressed="true">Morning</button>
+          <button data-time="lunch" aria-pressed="false">Lunch</button>
+          <button data-time="evening" aria-pressed="false">Evening</button>
+        </div>
+        <ul id="board-list" aria-live="polite"></ul>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2>First time trying Maharashtrian food?</h2>
+      <div class="three">
+        <article>
+          <h3>Vada pav, ₹50</h3>
+          <p>A spiced potato fritter in a soft bread roll. It is Mumbai's best-known street snack, and easy to eat on the move.</p>
+        </article>
+        <article>
+          <h3>Misal pav, ₹140</h3>
+          <p>A spicy sprouted bean curry with a crunchy topping, served with two rolls to scoop it up.</p>
+        </article>
+        <article>
+          <h3>Sol kadhi, ₹90</h3>
+          <p>A cool pink drink made from kokum fruit and coconut milk. Have it after something spicy.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="visit">
+      <div class="wrap three">
+        <div><h2>Find it</h2><p>Shop 20, Kohinoor Corner, near Siddhivinayak Temple</p></div>
+        <div><h2>Opening hours</h2><p>7 am to 9 pm, every day</p></div>
+        <div><h2>Paying</h2><p>UPI and credit cards accepted</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Shop 20, Kohinoor Corner, Veer Savarkar Marg, Prabhadevi, Mumbai 400025</p>
+    <p><a href="tel:+919326018169">093260 18169</a></p>
+    <p class="small">A student project by Shreya Dixit. Menu and prices are from Zomato, December 2026. Prices at the counter may differ.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

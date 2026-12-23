@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Swadisht, Prabhadevi</title>
+  <meta name="description" content="Menu and prices at Swadisht: snacks, lunch and drinks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="shop-name" href="index.html">Swadisht <span lang="mr">चव महाराष्ट्राची</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Show pages">☰</button>
+    <ul id="nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html" aria-current="page">Menu</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <h1>Menu</h1>
+      <p>Everything is vegetarian. Tap Add to see what your order would cost.</p>
+    </section>
+
+    <section class="wrap menu-layout">
+      <div>
+        <div class="menu-tools">
+          <label for="search">Search the menu</label>
+          <input id="search" type="search" placeholder="Try pav or thalipeeth">
+          <div class="tabs" id="category-tabs">
+            <button data-cat="All" aria-pressed="true">All</button>
+            <button data-cat="Snacks" aria-pressed="false">Snacks</button>
+            <button data-cat="Lunch" aria-pressed="false">Lunch</button>
+            <button data-cat="Drinks" aria-pressed="false">Drinks</button>
+            <button data-cat="Extras" aria-pressed="false">Extras</button>
+          </div>
+        </div>
+        <div id="menu-list"><noscript>Please turn on JavaScript to see the menu, or see it on Zomato.</noscript></div>
+      </div>
+
+      <aside class="board order" id="order">
+        <h2>Plan your order</h2>
+        <ul id="order-list"></ul>
+        <p class="total">Total <strong id="order-total">₹0</strong></p>
+        <a class="button" href="https://www.zomato.com/mumbai/swadisht-prabhadevi/order" target="_blank" rel="noopener">Order on Zomato</a>
+        <p>Or visit the shop. Swadisht is on Swiggy too.</p>
+        <button class="link-button" id="clear-order">Clear order</button>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Shop 20, Kohinoor Corner, Veer Savarkar Marg, Prabhadevi, Mumbai 400025</p>
+    <p><a href="tel:+919326018169">093260 18169</a></p>
+    <p class="small">A student project by Shreya Dixit. Menu and prices are from Zomato, December 2026. Prices at the counter may differ.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
